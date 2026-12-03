@@ -34,20 +34,34 @@ void sum_range() {
     (void)acc;
 }
 
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
 extern "C" int ivory_signal();
-extern "C" void prime_maple();
-extern "C" void frost_haven();
-extern "C" void verdant_thicket();
-extern "C" void brisk_vale();
+extern "C" void silver_spruce();
+extern "C" void verdant_maple();
+extern "C" void frost_compass();
+extern "C" void cedar_quartz();
 
 int main() {
     greatest_divisor();
     center_digit();
     arithmetic_sum();
     sum_range();
-    prime_maple();
-    frost_haven();
-    verdant_thicket();
-    brisk_vale();
+    sum_squares();
+    shift_left();
+    silver_spruce();
+    verdant_maple();
+    frost_compass();
+    cedar_quartz();
     return ivory_signal();
 }
