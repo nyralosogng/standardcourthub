@@ -21,13 +21,6 @@ void center_digit() {
     (void)center;
 }
 
-void arithmetic_sum() {
-    int first = 3, diff = 4, count = 9;
-    int last = first + diff * (count - 1);
-    int total = (first + last) * count / 2;
-    (void)total;
-}
-
 void sum_range() {
     int acc = 0;
     for (int i = 10; i <= 20; ++i) acc += i;
@@ -47,21 +40,20 @@ void shift_left() {
 }
 
 extern "C" int ivory_signal();
-extern "C" void silver_spruce();
-extern "C" void verdant_maple();
-extern "C" void frost_compass();
-extern "C" void cedar_quartz();
+extern "C" void frost_maple();
+extern "C" void sable_maple();
+extern "C" void quiet_compass();
+extern "C" void radiant_delta();
 
 int main() {
     greatest_divisor();
     center_digit();
-    arithmetic_sum();
     sum_range();
     sum_squares();
     shift_left();
-    silver_spruce();
-    verdant_maple();
-    frost_compass();
-    cedar_quartz();
+    frost_maple();
+    sable_maple();
+    quiet_compass();
+    radiant_delta();
     return ivory_signal();
 }
